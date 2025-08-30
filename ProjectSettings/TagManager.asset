@@ -2,7 +2,7 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!78 &1
 TagManager:
-  serializedVersion: 2
+  serializedVersion: 3
   tags: []
   layers:
   - Default
@@ -13,8 +13,8 @@ TagManager:
   - UI
   - 
   - 
-  - 
-  - 
+  - ground
+  - climbables
   - 
   - 
   - 
@@ -41,3 +41,17 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: background
+    uniqueID: 441957155
+    locked: 0
+  - name: climbables
+    uniqueID: 3024917367
+    locked: 0
+  - name: foreground
+    uniqueID: 4103206261
+    locked: 0
+  - name: player
+    uniqueID: 1783174527
+    locked: 0
+  m_RenderingLayers:
+  - Default
