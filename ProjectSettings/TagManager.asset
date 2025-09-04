@@ -3,7 +3,12 @@
 --- !u!78 &1
 TagManager:
   serializedVersion: 3
-  tags: []
+  tags:
+  - trigger1
+  - trigger2
+  - trigger3
+  - portal1
+  - portal2
   layers:
   - Default
   - TransparentFX
@@ -15,9 +20,9 @@ TagManager:
   - 
   - ground
   - climbables
-  - 
-  - 
-  - 
+  - obstacles
+  - trigger 1
+  - portal
   - 
   - 
   - 
@@ -49,6 +54,15 @@ TagManager:
     locked: 0
   - name: foreground
     uniqueID: 4103206261
+    locked: 0
+  - name: obstacles
+    uniqueID: 756778789
+    locked: 0
+  - name: trigger1
+    uniqueID: 650996291
+    locked: 0
+  - name: portal
+    uniqueID: 3669570769
     locked: 0
   - name: player
     uniqueID: 1783174527
